@@ -1,0 +1,9 @@
+Product,Category,Year,Region,Sales
+Laptop,Electronics,2024,North,50000
+Laptop,Electronics,2024,South,40000
+Mobile,Electronics,2024,North,30000
+Mobile,Electronics,2025,South,35000
+Chair,Furniture,2024,North,15000
+Chair,Furniture,2025,South,20000
+Table,Furniture,2025,North,25000
+Table,Furniture,2025,South,30000
